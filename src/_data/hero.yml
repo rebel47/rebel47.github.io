@@ -1,0 +1,25 @@
+# Hero section at the top of the page.
+# `bio` supports inline Markdown (**bold**).
+
+availability: Available for AI Engineer & Applied ML roles · Munich / Hybrid
+
+bio: >-
+  I build AI-powered software from model orchestration and evaluation to APIs, user interfaces, and cloud deployment.
+  My experience spans industrial multi-agent systems at **Siemens Energy**, procurement automation at **Zalion**,
+  and large-scale ML research across **90M+ records** at the **Institute for Employment Research**.
+
+# Rows under the portrait
+facts:
+  - label: Location
+    value: Munich, Germany
+  - label: Focus
+    value: Multi-Agent Systems & LLMs
+  - label: Education
+    value: M.Sc. Data Science (FAU)
+
+# "Industry & Research Experience" strip
+organizations:
+  - Zalion GmbH
+  - Siemens Energy
+  - BASF
+  - Institute for Employment Research (IAB)

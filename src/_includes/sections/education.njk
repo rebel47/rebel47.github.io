@@ -1,0 +1,63 @@
+{% from "partials/macros.njk" import sectionHeader %}
+<section class="section section-alt" id="education">
+  <div class="container">
+    {{ sectionHeader(
+      "Academic Background",
+      "Education, Awards & Certifications",
+      "Rigorous foundations in computer science, statistics, and machine learning."
+    ) }}
+
+    <div class="edu-grid">
+      <div class="edu-column">
+        <h3 class="column-heading">Degree Programs</h3>
+        {%- for degree in education.degrees %}
+        <div class="edu-card">
+          <div class="edu-years">{{ degree.period }}</div>
+          <h4 class="edu-degree">{{ degree.degree }}</h4>
+          <div class="edu-school">{{ degree.school }}</div>
+          <p class="edu-description">{{ degree.description }}</p>
+        </div>
+        {%- endfor %}
+
+        <h3 class="column-heading">Awards</h3>
+        <div class="certs-list">
+          {%- for award in education.awards %}
+          {%- set awardTag = "a" if award.url else "div" %}
+          <{{ awardTag }} class="cert-item"{% if award.url %} href="{{ award.url }}" target="_blank" rel="noopener noreferrer"{% endif %}>
+            <div class="cert-info">
+              <span class="cert-name">{{ award.title }}</span>
+              <span class="cert-issuer">{{ award.detail }}</span>
+            </div>
+            <span class="cert-link">{{ award.badge }}</span>
+          </{{ awardTag }}>
+          {%- endfor %}
+        </div>
+      </div>
+
+      <div class="edu-column">
+        <h3 class="column-heading">Verified Certifications</h3>
+        <div class="certs-list">
+          {%- for cert in education.certifications %}
+          {%- if cert.url %}
+          <a class="cert-item" href="{{ cert.url }}" target="_blank" rel="noopener noreferrer">
+            <div class="cert-info">
+              <span class="cert-name">{{ cert.name }}</span>
+              <span class="cert-issuer">{{ cert.issuer }}</span>
+            </div>
+            <span class="cert-link">Verify ↗</span>
+          </a>
+          {%- else %}
+          <div class="cert-item">
+            <div class="cert-info">
+              <span class="cert-name">{{ cert.name }}</span>
+              <span class="cert-issuer">{{ cert.issuer }}</span>
+            </div>
+            <span class="cert-badge">Credential</span>
+          </div>
+          {%- endif %}
+          {%- endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

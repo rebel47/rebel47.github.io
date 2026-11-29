@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Air Lune</title>
+  <rect width="512" height="512" rx="112" fill="#06101e"/>
+  <path fill="#38bdf8" d="M280 72A184 184 0 1 0 437 351 150 150 0 1 1 335 106 183 183 0 0 0 280 72Z"/>
+  <path fill="none" stroke="#e0f2fe" stroke-linecap="round" stroke-width="34" d="M113 402c89-14 177-68 239-171"/>
+  <path fill="#e0f2fe" d="m318 190 89 14-34 88-21-61-61-20Z"/>
+</svg>

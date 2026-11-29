@@ -1,0 +1,82 @@
+# Work experience timeline, in the same order as the CV.
+# `highlights` support inline Markdown (**bold**). Quote any line that starts with **.
+
+- role: Founder & AI Engineer
+  company: Ilham Labs
+  location: Germany
+  period: Aug 2026 - Present
+  highlights:
+    - Led product development from architecture and implementation through deployment and operations.
+    - Built **AirLune**, a social focus platform with **175+ users**, shared Pomodoro sessions, live presence, and voice chat.
+    - Built **Lattice Lab**, a collaborative AI workspace with parallel model runs, branching conversations, and context merging.
+    - Added shared file storage with owner controls that limit which files AI can use for each member.
+    - Built **Aster**, an Electron AI browser that connects to local Ollama servers and Gemini, OpenAI, and Anthropic APIs.
+  tech: [Product Architecture, Next.js, FastAPI, Electron, LiveKit, Docker, AWS]
+
+- role: Junior AI Engineer
+  company: Zalion GmbH
+  location: Munich, Germany
+  period: Mar 2026 - Jul 2026
+  highlights:
+    - Built Zalion's first **request for quotation (RFQ) drafting agent** using **LangGraph**.
+    - Contributed to the existing Quote Negotiation (QN) agent and developed email assistance features.
+    - Built **FastAPI** endpoints and **Next.js** interfaces that streamed agent responses using Server-Sent Events (SSE).
+    - Refined agent routing and workflow execution to avoid unnecessary processing.
+    - Contributed to deployments on **AWS EC2** using Docker and GitHub Actions.
+  tech: [LangGraph, Multi-Agent Systems, FastAPI, Next.js, SSE, AWS EC2, Docker, GitHub Actions]
+
+- role: Master's Thesis · Junior Data Scientist (NLP)
+  company: Siemens Energy
+  location: Erlangen, Germany
+  period: Jul 2025 - Feb 2026
+  highlights:
+    - Designed a modular **LangGraph** and **LangChain** framework with YAML agent configuration for industrial NLP.
+    - Implemented tool execution and persistent conversation state with **PostgreSQL** checkpointing.
+    - Built OpenAI-compatible **FastAPI** endpoints for streaming responses and managing agents and tools.
+    - Integrated execution audit logs and **human approval** for external actions.
+    - Validated the framework in factory acceptance and terminal management workflows.
+  tech: [LangGraph, LangChain, PostgreSQL, FastAPI, Human-in-the-Loop, Industrial NLP]
+
+- role: Research Assistant
+  company: Institute for Employment Research (IAB)
+  location: Nuremberg, Germany
+  period: Nov 2024 - Feb 2026
+  highlights:
+    - Built preprocessing and feature engineering pipelines for labor market datasets with **90M+ records**.
+    - Compared **XGBoost, Random Forest, and SVM** models for ranking job offers to support caseworker decisions.
+    - Addressed class imbalance through weight estimation and **positive-unlabeled learning**.
+    - Evaluated XGBoost models using the **equality of opportunity gap** to assess fairness.
+  tech: [90M+ Records, XGBoost, Positive-Unlabeled Learning, Fairness Evaluation, Feature Engineering, Python]
+
+- role: Data Consultant Intern
+  company: BASF
+  location: Ludwigshafen am Rhein, Germany
+  period: Apr 2025 - Jul 2025
+  highlights:
+    - Built a **Streamlit** and **OpenAI** tool for validating structured data.
+    - Added configurable checks, data quality scoring, and automated reports that flagged validation issues.
+    - Developed an internal event app for submissions, voting, analytics, and access control.
+    - Supported internal tools for project management and operational workflows.
+  tech: [Data Validation, Applied Generative AI, OpenAI, Streamlit, Internal Tools]
+
+- role: Business Development Intern
+  company: Shape AI
+  location: Delhi, India
+  period: Mar 2021 - Oct 2021
+  highlights:
+    - Analyzed sales data in **Power BI** to identify performance trends and support business decisions.
+    - Built Power BI dashboards and visualizations that made key sales metrics easier to review across the organization.
+    - Used course and audience data to design the winter training program and support enrollment planning.
+    - Analyzed target audience behavior to inform how the marketing team promoted training courses.
+  tech: [Power BI, Sales Analytics, Dashboards, Audience Analysis]
+
+- role: Web Developer Intern
+  company: Hoda Engineering Works
+  location: Delhi, India
+  period: Sep 2020 - Jan 2021
+  highlights:
+    - Built responsive websites with HTML, CSS, Bootstrap, and JavaScript for desktop and mobile layouts.
+    - Tested and debugged layouts across devices and browsers to improve usability and accessibility.
+    - Optimized JavaScript and CSS to improve page load times and keep interactive elements responsive.
+    - Applied modern web development practices to improve and maintain frontend code across website projects.
+  tech: [HTML, CSS, Bootstrap, JavaScript, Responsive Design]

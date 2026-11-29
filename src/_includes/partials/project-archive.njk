@@ -1,0 +1,49 @@
+{#- Searchable archive of all projects (projects/archive.yml). Filtering is in src/js/archive.js. -#}
+{%- set total = projects.archive | length -%}
+<div class="archive-section">
+  <div class="archive-toggle-bar">
+    <div>
+      <h3 class="archive-headline">Complete Project Archive</h3>
+      <p class="archive-subline">Browse all {{ total }} production apps, AI experiments, research tools, and open-source packages.</p>
+    </div>
+    <button class="btn btn-sm btn-outline archive-expand-btn" id="archive-toggle-btn" type="button" aria-expanded="false" aria-controls="archive-content">
+      <span>View All {{ total }} Projects</span>
+      {% icon "chevron-down", "icon chevron-icon" %}
+    </button>
+  </div>
+
+  <div class="archive-content" id="archive-content" hidden>
+    <div class="archive-filters">
+      <div class="filter-pills" role="group" aria-label="Filter projects by category">
+        <button class="filter-pill active" type="button" data-filter="all">All ({{ total }})</button>
+        {%- for key, category in projects.categories %}
+        <button class="filter-pill" type="button" data-filter="{{ key }}">{{ category.filter }}</button>
+        {%- endfor %}
+      </div>
+      <div class="search-box">
+        {% icon "search", "search-icon" %}
+        <input type="search" id="archive-search" placeholder="Search by tech or keyword..." autocomplete="off" aria-label="Search projects">
+      </div>
+    </div>
+
+    <div class="archive-table" id="archive-table">
+      {%- for item in projects.archive %}
+      {%- set rowTag = "a" if item.url else "div" %}
+      <{{ rowTag }} class="archive-row" data-category="{{ item.category }}"{% if item.url %} href="{{ item.url }}" target="_blank" rel="noopener noreferrer"{% endif %}>
+        <div class="col-name">
+          <strong>{{ item.name }}</strong>
+          <span class="row-subtitle">{{ item.description }}</span>
+        </div>
+        <div class="col-stack">{{ item.stack | join(" · ") }}</div>
+        <div class="col-badge"><span class="tag-sm tag-{{ item.category }}">{{ projects.categories[item.category].badge }}</span></div>
+        <div class="col-arrow">{% if item.url %}↗{% endif %}</div>
+      </{{ rowTag }}>
+      {%- endfor %}
+    </div>
+
+    <div class="archive-status-bar">
+      <span id="archive-count-label">Showing {{ total }} of {{ total }} projects</span>
+      <span id="archive-empty-label" hidden>No matching projects found.</span>
+    </div>
+  </div>
+</div>

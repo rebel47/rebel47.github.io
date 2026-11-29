@@ -1,0 +1,34 @@
+# Technical skills cards and spoken languages (mirrors the CV's SKILLS section).
+# Items support inline Markdown (**bold**). Quote any line that starts with **.
+# `icon` is a name from src/_config/icons.js.
+
+groups:
+  - title: AI & Multi-Agent Systems
+    icon: bulb
+    items:
+      - "**Generative AI Systems**: Agentic AI, LangGraph, LangChain, LangSmith, MCP, RAG"
+      - "**Natural Language Processing**: Hugging Face, Transformers, LLM fine-tuning, Prompt Engineering"
+      - "**AI-Assisted Development**: Claude Code, OpenAI Codex, Cursor, GitHub Copilot"
+
+  - title: Machine Learning & Data
+    icon: chart
+    items:
+      - "**Machine Learning**: PyTorch, Scikit-learn, XGBoost, LightGBM, Feature Engineering, Model Evaluation"
+      - "**Programming**: Python, SQL, JavaScript"
+      - "**Data & Visualization**: Pandas, NumPy, Power BI, Plotly"
+
+  - title: Full-Stack & Cloud
+    icon: monitor
+    items:
+      - "**Backend & Web**: FastAPI, Django, Flask, Next.js, REST APIs"
+      - "**Cloud & DevOps**: AWS (EC2, S3, Lightsail), Docker, Git, GitHub Actions (CI/CD), Linux"
+      - "**Databases**: PostgreSQL, pgvector, Redis, Firebase"
+      - "**Other**: Electron, Flutter, HTML, CSS"
+
+languages:
+  - name: English
+    level: Professional proficiency
+  - name: German
+    level: A2 proficiency
+  - name: Hindi & Urdu
+    level: Native proficiency

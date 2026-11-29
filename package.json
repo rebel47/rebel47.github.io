@@ -1,0 +1,19 @@
+{
+  "name": "rebel47-portfolio",
+  "private": true,
+  "description": "Personal portfolio site for Mohammad Ayaz Alam, built with Eleventy.",
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "clean": "rm -rf _site"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "js-yaml": "^5.5.0",
+    "markdown-it": "^15.0.3"
+  }
+}

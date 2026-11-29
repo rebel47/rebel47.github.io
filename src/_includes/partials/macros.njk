@@ -1,0 +1,18 @@
+{# Shared markup helpers. Import with:
+   {% from "partials/macros.njk" import sectionHeader, techTags %} #}
+
+{% macro sectionHeader(tag, title, subtitle) %}
+<div class="section-header">
+  <div class="section-tag">{{ tag }}</div>
+  <h2 class="section-title">{{ title }}</h2>
+  <p class="section-subtitle">{{ subtitle }}</p>
+</div>
+{% endmacro %}
+
+{% macro techTags(tags) %}
+<div class="tech-tags">
+  {%- for tag in tags %}
+  <span class="tag">{{ tag }}</span>
+  {%- endfor %}
+</div>
+{% endmacro %}

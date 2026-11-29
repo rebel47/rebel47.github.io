@@ -1,0 +1,49 @@
+{#- One featured project card. Expects `project` from projects/featured.yml. -#}
+{% from "partials/macros.njk" import techTags %}
+{%- set hasMedia = project.preview or project.screenshot -%}
+<article class="featured-card{% if hasMedia %} featured-card-wide{% endif %}">
+  <div class="card-content">
+    <div class="card-meta">
+      <span class="badge badge-{{ project.badge.tone }}">{{ project.badge.label }}</span>
+      <span class="card-category">{{ project.category }}</span>
+    </div>
+
+    {%- if project.logo %}
+    <div class="project-brand-header">
+      <img src="{{ project.logo }}" alt="{{ project.logoAlt }}" class="project-mark{% if project.logoOnLight %} project-mark-light{% endif %}" width="44" height="44">
+      <h3 class="card-title">{{ project.title }}</h3>
+    </div>
+    {%- else %}
+    <h3 class="card-title">{{ project.title }}</h3>
+    {%- endif %}
+
+    <p class="card-desc">{{ project.description }}</p>
+
+    <ul class="card-features">
+      {%- for feature in project.features %}
+      <li>{{ feature | md | safe }}</li>
+      {%- endfor %}
+    </ul>
+
+    {{ techTags(project.tech) }}
+
+    <div class="card-links">
+      {%- for link in project.links %}
+      <a class="btn btn-sm {{ 'btn-primary' if loop.first else 'btn-ghost' }}" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">
+        <span>{{ link.label }}</span>
+        {% icon "external" %}
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+
+  {%- if project.preview %}
+  <div class="card-interactive-preview">
+    {% include "previews/" + project.preview + ".njk" %}
+  </div>
+  {%- elif project.screenshot %}
+  <div class="card-media-wrapper">
+    <img src="{{ project.screenshot.src }}" alt="{{ project.screenshot.alt }}" class="project-screenshot" loading="lazy">
+  </div>
+  {%- endif %}
+</article>

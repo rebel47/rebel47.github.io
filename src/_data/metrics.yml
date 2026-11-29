@@ -1,0 +1,17 @@
+# Fast-facts cards shown below the hero (the #about section).
+
+- value: 90M+
+  title: Records Analyzed
+  description: Engineered research ML pipelines at the Institute for Employment Research with positive-unlabeled learning.
+
+- value: 2+ Yrs
+  title: Enterprise AI Systems
+  description: Production multi-agent frameworks, LangGraph orchestration, and human-in-the-loop validation checkpoints.
+
+- value: 4+
+  title: Shipped Products
+  description: "Founded Ilham Labs: built Aster (AI desktop browser), Lattice Lab (collaborative AI workspace), Air Lune (175+ users), and whenyouopen.me."
+
+- value: M.Sc.
+  title: Data Science at FAU
+  description: Friedrich-Alexander-Universität Erlangen-Nürnberg. Focus on machine learning, time-series, and deep learning.

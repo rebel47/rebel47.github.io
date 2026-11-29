@@ -1,0 +1,191 @@
+# Complete project archive (searchable table under the featured cards).
+# Counts on the page ("View All N Projects", filter pill, status bar) are
+# computed from this list, so just add or remove entries.
+#
+#   category: key from categories.yml (ai | apps | data)
+#   stack:    shown joined with " · " and included in search
+#   url:      optional; rows without one render as plain (non-link) rows
+
+- name: "Aster: AI-Native Desktop Browser"
+  description: Chromium-based browser with an AI agent that works in your visible tabs and sessions
+  stack: [Electron, React, FastAPI, LangGraph, CDP]
+  category: ai
+  url: https://aster.ilhamlabs.io/
+
+- name: Lattice-Lab
+  description: Collaborative AI workspace with parallel model runs, branching, and context merging
+  stack: [Next.js, FastAPI, ReactFlow, PostgreSQL]
+  category: ai
+  url: https://lattice-lab.com
+
+- name: Air Lune
+  description: Social focus platform with 175+ users, shared Pomodoro sessions, live presence, and voice chat
+  stack: [Next.js, FastAPI, PostGIS, Redis, LiveKit]
+  category: apps
+  url: https://airlune.space
+
+- name: When You Open Me
+  description: End-to-end encrypted messaging service with scheduled unlocking
+  stack: [FastAPI, AWS S3, Docker, Nginx, Encryption]
+  category: apps
+  url: https://whenyouopen.me
+
+- name: Multi Agent Project Generator
+  description: LangGraph autonomous agent team turning prompts into structured codebases
+  stack: [LangGraph, Gemini, Pydantic, Python]
+  category: ai
+  url: https://github.com/rebel47/Multi-Agent-Project-Generator
+
+- name: Multi-Agent Research System
+  description: Search, reader, writer, and critic agents producing source-attributed research reports
+  stack: [LangChain, Tavily, Beautiful Soup, Streamlit]
+  category: ai
+  url: https://github.com/rebel47/Multi-Agent-Research-System
+
+- name: Retail Sales Forecasting (M5)
+  description: 28-day demand forecasts for 30,490 series; LightGBM cut RMSSE 23.8% vs. seasonal naive
+  stack: [Python, LightGBM, ARIMA, SARIMA]
+  category: data
+  url: https://github.com/rebel47/Machine-Learning-Project/tree/main/Project%201
+
+- name: Industrial Predictive Maintenance & Root Cause Analysis
+  description: LangGraph fault diagnosis from vibration data with cited root-cause reports (macro F1 1.00)
+  stack: [LangGraph, Hybrid Retrieval, FFT, Isolation Forest, Random Forest]
+  category: ai
+
+- name: "AccessLedger: Employee Access Governance"
+  description: "1st place hackathon prototype reviewing employee access across Slack, GitHub, and AWS"
+  stack: [Access Reviews, Slack, GitHub, AWS, Sovyn]
+  category: apps
+
+- name: "Ilmora: On-Device LLM App"
+  description: Private Flutter app running local quantised models offline with llama.cpp
+  stack: [Flutter, llama.cpp, GGUF, Android NDK]
+  category: ai
+  url: https://ilhamlabs.github.io/ilmora-web/
+
+- name: GPT-2 Poetry Fine-Tuning with RL
+  description: Reinforcement learning fine-tuning for rhyme, coherence, and creativity (~3,800 downloads)
+  stack: [PyTorch, Hugging Face, Policy Gradients]
+  category: ai
+  url: https://huggingface.co/ayazfau/GPT2-124M-poetry-RL
+
+- name: Data Quality Assessment Tool
+  description: Data validation engine with automated statistical scoring and PDF exports
+  stack: [Python, Streamlit, Gemini, Pandas]
+  category: data
+  url: https://data-quality-assessment.streamlit.app/
+
+- name: "Amorae: AI Companion"
+  description: Interactive AI companion with personalized personas and long-term memory
+  stack: [Flutter, Local LLMs, Vector DB]
+  category: ai
+  url: https://ilhamlabs.github.io/Amorae-Web/
+
+- name: RAG Chatbot Tone Emulation
+  description: Retrieval-augmented chatbot that emulates conversational tone from chat history
+  stack: [LangChain, ChromaDB, Streamlit]
+  category: ai
+  url: https://persona-chat.streamlit.app
+
+- name: "Spento: AI Expense Tracker"
+  description: Automated receipt OCR extraction, expense categorization, and budgets
+  stack: [Flutter, Vision AI, SQLite]
+  category: apps
+  url: https://ilhamlabs.github.io/Spento-Web/
+
+- name: Speech-to-Text Transcription App
+  description: Multilingual speech transcription and summarization with Whisper
+  stack: [OpenAI Whisper, Streamlit, Python]
+  category: ai
+  url: https://lina-speech-to-text.streamlit.app/
+
+- name: "Biller: Expense Management"
+  description: Invoice parsing, analytics dashboard, and exportable financial logs
+  stack: [Python, Streamlit, Pandas]
+  category: apps
+  url: https://biller.streamlit.app
+
+- name: Be-Healthier Fitness Tracker
+  description: Nutrition logging, workout metrics, and interactive progress charts
+  stack: [Python, Streamlit, Altair]
+  category: apps
+  url: https://be-healthier.streamlit.app/
+
+- name: WhatsApp Chat Analytics Engine
+  description: Natural language analysis, activity heatmaps, and sentiment distributions
+  stack: [Python, Pandas, Seaborn, Matplotlib]
+  category: data
+  url: https://github.com/rebel47/Whatsapp-Chat-Analyzer
+
+- name: "Food Locha: Vision Nutrition Analysis"
+  description: Multimodal food recognition with calorie estimation and dietary advice
+  stack: [Gemini Pro Vision, Streamlit, Python]
+  category: ai
+  url: https://github.com/rebel47/Food-Locha
+
+- name: AI Image-to-Story Narrator
+  description: Transforms visual scenes into narrated audio stories via multimodal LLMs
+  stack: [Gemini Vision, gTTS, Python]
+  category: ai
+  url: https://github.com/rebel47/imagetostory
+
+- name: ATS Resume & Cover Letter Optimizer
+  description: Evaluates resumes against job descriptions with targeted keyword gap analysis
+  stack: [Google Gemini, Python, PyPDF]
+  category: ai
+  url: https://github.com/rebel47/ATS-with-Cover-Letter
+
+- name: Neural Dynamics Course RAG QA
+  description: Lecture slide knowledge retrieval system built with LlamaIndex
+  stack: [LlamaIndex, Vector Embeddings, Python]
+  category: ai
+  url: https://github.com/rebel47/RAG-Powered-Q-A-for-Neural-Dynamics-Course-with-LlamaIndex
+
+- name: Email & SMS Spam Classifier
+  description: NLP classifier with TF-IDF vectorization and Multinomial Naive Bayes
+  stack: [Scikit-learn, NLTK, Python]
+  category: ai
+  url: https://github.com/rebel47/Email-SMS-Classifier
+
+- name: Facial Emotion Detection CNN
+  description: Deep convolutional neural network classifying 7 facial expressions in real time
+  stack: [Keras, OpenCV, CNN Architecture]
+  category: ai
+  url: https://github.com/rebel47/Emotion-Detection-System
+
+- name: Live Speech Translator
+  description: Streaming speech-to-speech translation app supporting 20+ languages
+  stack: [Flutter, Google Cloud Speech, Dart]
+  category: ai
+  url: https://github.com/rebel47/live-translation
+
+- name: StudySync Collaborative App
+  description: Synchronized Pomodoro sessions, shared notes, and group accountability
+  stack: [Flutter, Firebase Realtime, Dart]
+  category: apps
+  url: https://ilhamlabs.github.io/StudySync-Web/
+
+- name: Halal Food Checker
+  description: Ingredient label OCR scanning and automated dietary compliance validation
+  stack: [Flutter, Google ML Kit, Gemini]
+  category: ai
+  url: https://ilhamlabs.github.io/Halal-Food-Checker-Website/
+
+- name: Time Capsule Messages
+  description: Cryptographic time-lock messaging service with auditable delivery
+  stack: [Node.js, WebCrypto, PostgreSQL]
+  category: apps
+  url: https://github.com/rebel47/Time-Capsule-Messages
+
+- name: LinkedIn Post Graphic Generator
+  description: Programmatic visual generator with CLI, REST API, and batch workflows
+  stack: [Python, Pillow, FastAPI]
+  category: apps
+  url: https://github.com/rebel47/post-generator
+
+- name: Culinary AI Cooking Assistant
+  description: Computer vision pantry item recognition with voice-guided cooking assistance
+  stack: [Flutter, Multimodal LLMs, Dart]
+  category: ai
+  url: https://github.com/ilhamlabs-ai/Culinary-AI
