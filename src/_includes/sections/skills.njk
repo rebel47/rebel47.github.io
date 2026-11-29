@@ -1,0 +1,35 @@
+{% from "partials/macros.njk" import sectionHeader %}
+<section class="section" id="skills">
+  <div class="container">
+    {{ sectionHeader(
+      "Core Competencies",
+      "Technical Expertise",
+      "Practical tools and frameworks I use to engineer robust AI systems."
+    ) }}
+
+    <div class="skills-grid">
+      {%- for group in skills.groups %}
+      <div class="skill-category-card">
+        <div class="category-header">
+          <div class="category-icon">
+            {% icon group.icon, "" %}
+          </div>
+          <h3>{{ group.title }}</h3>
+        </div>
+        <ul class="skill-list">
+          {%- for item in group.items %}
+          <li>{{ item | md | safe }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </div>
+
+    <div class="languages-banner">
+      <span class="lang-title">Spoken Languages:</span>
+      {%- for lang in skills.languages %}
+      <span class="lang-pill"><strong>{{ lang.name }}</strong> ({{ lang.level }})</span>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

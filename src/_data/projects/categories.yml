@@ -1,0 +1,15 @@
+# Archive categories. The key is what archive.yml entries use in `category`.
+#   filter: label on the filter pill above the archive table
+#   badge:  short label shown on each row
+
+ai:
+  filter: AI & Multi-Agent
+  badge: AI & ML
+
+apps:
+  filter: Applications
+  badge: App
+
+data:
+  filter: Data Science
+  badge: Data

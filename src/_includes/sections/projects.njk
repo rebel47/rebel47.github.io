@@ -1,0 +1,18 @@
+{% from "partials/macros.njk" import sectionHeader %}
+<section class="section" id="projects">
+  <div class="container">
+    {{ sectionHeader(
+      "Featured Engineering Work",
+      "Selected Systems & Products",
+      "A curated look at multi-agent architectures, collaborative platforms, and on-device machine learning."
+    ) }}
+
+    <div class="featured-projects-grid">
+      {%- for project in projects.featured %}
+      {% include "partials/project-card.njk" %}
+      {%- endfor %}
+    </div>
+
+    {% include "partials/project-archive.njk" %}
+  </div>
+</section>

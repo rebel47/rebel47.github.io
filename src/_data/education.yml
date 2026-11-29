@@ -1,0 +1,52 @@
+# Degrees, awards and certifications.
+
+degrees:
+  - period: Oct 2022 - Present
+    degree: Master of Science in Data Science
+    school: Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Germany
+    description: "Courses: Business Analytics, ML Time Series, ML in Finance, Mathematics of Learning, Linked Data."
+
+  - period: Aug 2018 - Sep 2021
+    degree: Bachelor of Computer Applications
+    school: Guru Gobind Singh Indraprastha University (GGSIPU), Delhi, India
+    description: "Courses: OOPs, Network Security, DBMS, Web Technologies, Data Warehousing and Data Mining."
+
+# `badge` is the short label on the right; `url` is optional.
+awards:
+  - title: "Community Hackathon: Shape it for Real"
+    detail: IT Labs Nürnberg · AccessLedger
+    badge: 1st Place
+    url: https://www.it-labs.de/
+
+  - title: Google Developer Group (GDG) Nürnberg
+    detail: Selected among the best projects
+    badge: Shared Prize
+
+# Certifications with a `url` get a "Verify ↗" link; without one they show "Credential".
+certifications:
+  - name: AI Agents Fundamentals
+    issuer: Hugging Face
+
+  - name: Full Stack Data Analytics
+    issuer: iNeuron
+    url: https://learn.ineuron.ai/certificate/45256cc1-c994-499a-ab10-baebf441de51
+
+  - name: Deep Learning Foundation
+    issuer: iNeuron
+    url: https://learn.ineuron.ai/certificate/69f88ff4-9649-4363-85cb-c3de6f047aa2
+
+  - name: Intro to Machine Learning
+    issuer: Kaggle
+    url: https://www.kaggle.com/learn/certification/mohammadayazalam/intro-to-machine-learning
+
+  - name: Data Analysis with Python
+    issuer: freeCodeCamp
+
+  # Not listed on the current CV; kept on the site. Delete if no longer wanted.
+  - name: ChatGPT Prompt Engineering for Developers
+    issuer: DeepLearning.AI
+    url: https://learn.deeplearning.ai/accomplishments/303988d6-a049-493b-9d32-54b63e7b07a5
+
+  - name: NLP Foundation
+    issuer: iNeuron
+    url: https://learn.ineuron.ai/certificate/40f9029d-d660-4b6e-9eb8-bbaea9407a3e

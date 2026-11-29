@@ -1,0 +1,39 @@
+<header class="site-header" id="header">
+  <div class="nav-container">
+    <a class="brand" href="#top" aria-label="{{ site.name }} Home">
+      <span class="brand-avatar">
+        <img src="{{ site.avatar }}" alt="{{ site.name }}" width="38" height="38">
+      </span>
+      <div class="brand-text">
+        <span class="brand-name">{{ site.shortName }}</span>
+        <span class="brand-title">{{ site.shortRole }}</span>
+      </div>
+    </a>
+
+    <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+      {%- for item in site.nav %}
+      <a class="nav-item" href="{{ item.href }}">{{ item.label }}</a>
+      {%- endfor %}
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-sm btn-outline cv-btn" href="{{ site.documents.cv }}" target="_blank" rel="noopener noreferrer" title="Download CV">
+        {% icon "download" %}
+        <span>CV</span>
+      </a>
+      <a class="btn btn-sm btn-outline cv-btn" href="{{ site.documents.portfolio }}" target="_blank" rel="noopener noreferrer" title="View Portfolio PDF">
+        {% icon "external" %}
+        <span>Portfolio PDF</span>
+      </a>
+      <button class="theme-btn" id="theme-toggle" type="button" aria-label="Toggle theme">
+        {% icon "sun", "icon-sun" %}
+        {% icon "moon", "icon-moon" %}
+      </button>
+      <button class="mobile-toggle" id="mobile-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>

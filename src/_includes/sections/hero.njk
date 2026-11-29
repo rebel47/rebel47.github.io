@@ -1,0 +1,75 @@
+<section class="hero-section" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <div class="status-pill">
+        <span class="status-indicator"></span>
+        <span>{{ hero.availability }}</span>
+      </div>
+
+      <h1 class="hero-name">{{ site.name }}</h1>
+      <p class="hero-role">{{ site.role }}</p>
+
+      <p class="hero-bio">{{ hero.bio | md | safe }}</p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="{{ site.documents.cv }}" target="_blank" rel="noopener noreferrer">
+          {% icon "download" %}
+          <span>Download CV (PDF)</span>
+        </a>
+        <a class="btn btn-secondary" href="{{ site.documents.portfolio }}" target="_blank" rel="noopener noreferrer">
+          {% icon "external" %}
+          <span>Portfolio PDF (4 Pages)</span>
+        </a>
+        <button class="btn btn-ghost" type="button" data-copy-email="{{ site.email }}">
+          {% icon "copy" %}
+          <span class="copy-text">Copy Email</span>
+        </button>
+      </div>
+
+      <div class="social-bar">
+        <a class="social-link" href="{{ site.social.github.url }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          {% icon "github", "social-icon" %}
+          <span>{{ site.social.github.handle }}</span>
+        </a>
+        <a class="social-link" href="{{ site.social.linkedin.url }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          {% icon "linkedin", "social-icon" %}
+          <span>{{ site.social.linkedin.handle }}</span>
+        </a>
+        <a class="social-link" href="mailto:{{ site.email }}" aria-label="Email">
+          {% icon "mail", "social-icon" %}
+          <span>{{ site.email }}</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <div class="portrait-card">
+        <div class="portrait-image-wrapper">
+          <img src="{{ site.avatar }}" alt="{{ site.name }}" class="portrait-img" width="600" height="600" fetchpriority="high">
+        </div>
+        <div class="portrait-details">
+          {%- for fact in hero.facts %}
+          <div class="portrait-row">
+            <span class="detail-label">{{ fact.label }}</span>
+            <span class="detail-value">{{ fact.value }}</span>
+          </div>
+          {%- endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="trust-bar">
+      <span class="trust-label">Industry & Research Experience:</span>
+      <div class="trust-logos">
+        {%- for org in hero.organizations %}
+        {%- if not loop.first %}
+        <span class="trust-dot">·</span>
+        {%- endif %}
+        <span class="trust-item"><strong>{{ org }}</strong></span>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>

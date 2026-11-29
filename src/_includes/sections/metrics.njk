@@ -1,0 +1,13 @@
+<section class="metrics-section" id="about">
+  <div class="container">
+    <div class="metrics-grid">
+      {%- for metric in metrics %}
+      <div class="metric-card">
+        <div class="metric-number">{{ metric.value }}</div>
+        <div class="metric-title">{{ metric.title }}</div>
+        <div class="metric-desc">{{ metric.description }}</div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

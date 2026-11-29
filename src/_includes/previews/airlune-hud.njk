@@ -1,0 +1,44 @@
+{#- Decorative flight HUD for the Air Lune card. Styles: src/css/sections/project-previews.css -#}
+{%- set progress = 68 -%}
+<div class="flight-hud">
+  <div class="hud-header">
+    <div class="route-badge">
+      <span class="airport-code">MUC</span>
+      <span class="flight-arrow">✈</span>
+      <span class="airport-code">SFO</span>
+    </div>
+    <div class="hud-status">
+      <span class="pulse-indicator"></span>
+      <span>CRUISE · FL380</span>
+    </div>
+  </div>
+  <div class="flight-progress-bar">
+    <div class="progress-track">
+      <div class="progress-fill" style="width: {{ progress }}%;"></div>
+      <div class="plane-icon-marker" style="left: {{ progress }}%;">✈</div>
+    </div>
+    <div class="progress-labels">
+      <span>Munich (MUC)</span>
+      <span>{{ progress }}% of route</span>
+      <span>San Francisco (SFO)</span>
+    </div>
+  </div>
+  <div class="cabin-hud-grid">
+    <div class="cabin-stat">
+      <span class="stat-lbl">Focus Timer</span>
+      <span class="stat-val highlight">24:18 remaining</span>
+    </div>
+    <div class="cabin-stat">
+      <span class="stat-lbl">Voice Cabin</span>
+      <span class="stat-val livekit-voice">● LiveKit Active (4/4)</span>
+    </div>
+    <div class="cabin-stat">
+      <span class="stat-lbl">Cabin Crew</span>
+      <span class="stat-val">Ayaz (Multi-Agent API), Sarah, Leo</span>
+    </div>
+    <div class="cabin-stat">
+      <span class="stat-lbl">Soundscape</span>
+      <span class="stat-val">Cabin Hum + Rain</span>
+    </div>
+  </div>
+</div>
