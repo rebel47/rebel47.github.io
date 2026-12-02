@@ -8,7 +8,10 @@ role: AI Engineer & Applied ML Developer
 shortRole: AI Engineer
 location: Munich, Germany
 email: alam.ayaz47@gmail.com
-avatar: /image/self1.png
+# Headshot: small avatar (header, mobile hero) and large portrait (desktop hero, share image).
+# /image/self1.png is the original; kept because its public URL may be linked elsewhere.
+avatar: /image/headshot-128.webp
+portrait: /image/headshot-720.webp
 
 documents:
   cv: /assets/CV.pdf
@@ -30,14 +33,14 @@ meta:
   description: Mohammad Ayaz Alam is an AI Engineer and Applied ML Developer based in Munich, Germany. Building production multi-agent systems, local LLM applications, and scalable data architectures.
   ogDescription: AI Engineer & Applied ML Developer. Building production multi-agent systems, local LLM applications, and machine learning research on large datasets.
   twitterDescription: Production multi-agent systems, local LLMs, and large-scale ML pipelines.
-  image: /assets/social-preview.png
+  image: /assets/social-preview.jpg   # 1200x630, regenerate with: npm run social-card
   themeColor: "#090d16"
 
 # Top navigation. Each href must match a section id on the page;
 # the active-link highlight is derived from this list.
 nav:
-  - label: About
-    href: "#about"
+  - label: Highlights
+    href: "#highlights"
   - label: Work
     href: "#projects"
   - label: Experience

@@ -7,12 +7,14 @@ import { initMobileNav } from './mobile-nav.js';
 import { initCopyEmail } from './copy-email.js';
 import { initArchive } from './archive.js';
 import { initScrollSpy } from './scrollspy.js';
+import { initContactForm } from './contact-form.js';
 
 initTheme();
 initMobileNav();
 initCopyEmail();
 initArchive();
 initScrollSpy();
+initContactForm();
 
 // Keep the footer year current between deploys
 document.querySelectorAll('[data-year]').forEach((el) => {

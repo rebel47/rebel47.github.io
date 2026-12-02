@@ -29,11 +29,11 @@ certifications:
 
   - name: Full Stack Data Analytics
     issuer: iNeuron
-    url: https://learn.ineuron.ai/certificate/45256cc1-c994-499a-ab10-baebf441de51
+    # url: https://learn.ineuron.ai/certificate/45256cc1-c994-499a-ab10-baebf441de51  (learn.ineuron.ai shut down; link dead as of Dec 2026)
 
   - name: Deep Learning Foundation
     issuer: iNeuron
-    url: https://learn.ineuron.ai/certificate/69f88ff4-9649-4363-85cb-c3de6f047aa2
+    # url: https://learn.ineuron.ai/certificate/69f88ff4-9649-4363-85cb-c3de6f047aa2  (learn.ineuron.ai shut down; link dead as of Dec 2026)
 
   - name: Intro to Machine Learning
     issuer: Kaggle
@@ -49,4 +49,4 @@ certifications:
 
   - name: NLP Foundation
     issuer: iNeuron
-    url: https://learn.ineuron.ai/certificate/40f9029d-d660-4b6e-9eb8-bbaea9407a3e
+    # url: https://learn.ineuron.ai/certificate/40f9029d-d660-4b6e-9eb8-bbaea9407a3e  (learn.ineuron.ai shut down; link dead as of Dec 2026)

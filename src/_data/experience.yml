@@ -1,4 +1,5 @@
 # Work experience timeline, in the same order as the CV.
+# Set `earlier: true` (with a one-line `summary`) to show a role compactly under the timeline.
 # `highlights` support inline Markdown (**bold**). Quote any line that starts with **.
 
 - role: Founder & AI Engineer
@@ -59,24 +60,18 @@
     - Supported internal tools for project management and operational workflows.
   tech: [Data Validation, Applied Generative AI, OpenAI, Streamlit, Internal Tools]
 
+# Earlier roles (`earlier: true`) render as compact one-line entries under the timeline.
+
 - role: Business Development Intern
   company: Shape AI
   location: Delhi, India
   period: Mar 2021 - Oct 2021
-  highlights:
-    - Analyzed sales data in **Power BI** to identify performance trends and support business decisions.
-    - Built Power BI dashboards and visualizations that made key sales metrics easier to review across the organization.
-    - Used course and audience data to design the winter training program and support enrollment planning.
-    - Analyzed target audience behavior to inform how the marketing team promoted training courses.
-  tech: [Power BI, Sales Analytics, Dashboards, Audience Analysis]
+  earlier: true
+  summary: Power BI sales dashboards and audience analysis for training programs
 
 - role: Web Developer Intern
   company: Hoda Engineering Works
   location: Delhi, India
   period: Sep 2020 - Jan 2021
-  highlights:
-    - Built responsive websites with HTML, CSS, Bootstrap, and JavaScript for desktop and mobile layouts.
-    - Tested and debugged layouts across devices and browsers to improve usability and accessibility.
-    - Optimized JavaScript and CSS to improve page load times and keep interactive elements responsive.
-    - Applied modern web development practices to improve and maintain frontend code across website projects.
-  tech: [HTML, CSS, Bootstrap, JavaScript, Responsive Design]
+  earlier: true
+  summary: Responsive websites with HTML, CSS, Bootstrap, and JavaScript

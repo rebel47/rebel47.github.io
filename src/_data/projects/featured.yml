@@ -1,4 +1,5 @@
-# Featured project cards, rendered in this order.
+# Featured project cards, rendered in this order. Keep this list short (about 5):
+# everything else belongs in archive.yml.
 #
 # Fields
 #   title        Card heading
@@ -7,11 +8,12 @@
 #   logoOnLight  true for dark logos on transparent backgrounds: shows them on a white tile
 #   badge        { label, tone }  tone: accent | success | info
 #   category     Small grey label next to the badge
-#   description  One paragraph
-#   features     Bullet list. Inline Markdown allowed. Quote any line that
-#                starts with ** (YAML would otherwise misread it).
-#   tech         Tag list
-#   links        First link is the primary (filled) button, the rest are ghost buttons
+#   description  One or two sentences
+#   features     3 bullets, outcome first. Inline Markdown allowed. Quote any line
+#                that starts with ** (YAML would otherwise misread it).
+#   tech         Tag list (5-6 is plenty)
+#   links        First link is the primary (filled) button, the rest are ghost buttons.
+#                Put depth in a case study (ilhamlabs.io/work/...) rather than more bullets.
 #   preview      Optional mockup from src/_includes/previews/<preview>.njk
 #   screenshot   Optional { src, alt } image
 #
@@ -25,18 +27,17 @@
   category: Agentic AI & Desktop
   description: >-
     A Chromium-based desktop browser with an AI agent that works directly in your visible tabs,
-    using the same website sessions as you. Built local-first, Aster combines everyday browsing with
-    agent-driven research, form filling, and end-to-end workflows.
+    using the same website sessions as you.
   features:
-    - "**Multi-model AI:** Bring your own API key for OpenAI, Anthropic, or Gemini, or connect a local Ollama model."
-    - "**Agent in the same tabs:** Navigates real Chromium pages over CDP and shares active site sessions instead of opening a second browser."
-    - "**Controlled automation:** Task-based permission modes, inline approvals, resumable workflows, and verification of task outcomes."
-    - "**Documents & job workflows:** Persistent document library, resume attachments, form completion, and job-specific cover-letter PDFs."
-    - "**Installable desktop app:** Packaged for macOS, Windows, and Linux with locally stored user settings."
-  tech: [Electron, Chromium, React, Vite, Python, FastAPI, LangGraph, CDP, PyInstaller]
+    - "**Agent in your real tabs:** drives Chromium over CDP with your existing sessions, no second browser."
+    - "**Controlled automation:** permission modes, inline approvals, and resumable, verified workflows."
+    - "**Any model, local-first:** OpenAI, Anthropic, Gemini, or local Ollama; installers for macOS, Windows, and Linux."
+  tech: [Electron, React, FastAPI, LangGraph, CDP]
   links:
-    - label: Visit Aster (aster.ilhamlabs.io)
+    - label: Visit Aster
       url: https://aster.ilhamlabs.io/
+    - label: Read case study
+      url: https://ilhamlabs.io/work/aster.html
   preview: aster-browser
 
 - title: "Lattice Lab: Collaborative AI Workspace"
@@ -45,121 +46,68 @@
   badge: { label: Featured Architecture, tone: accent }
   category: Multi-Model AI Workspace
   description: >-
-    A visual, collaborative workspace for exploring AI conversations as connected graphs instead of isolated
-    chat threads. Users branch questions, compare models side by side, and merge the most valuable results
-    while keeping context visible.
+    Explore AI conversations as connected graphs instead of isolated chat threads: branch questions,
+    compare models side by side, and merge the best results.
   features:
-    - Parallel model runs with real-time streaming and side-by-side comparison across LLM providers
-    - Graph-based conversations with branching and context merging on a node canvas
-    - Authenticated shared workspaces with access roles and PostgreSQL-backed persistence
-    - Shared file storage with owner controls that limit which files AI can use for each member
-  tech: [Next.js, FastAPI, ReactFlow, PostgreSQL, Multi-model LLMs, Docker]
+    - "**Parallel model runs** with real-time streaming across multiple LLM providers."
+    - "**Shared workspaces** with access roles, PostgreSQL persistence, and owner-controlled file access for AI."
+    - "**Graph conversations** with branching and context merging on a node canvas."
+  tech: [Next.js, FastAPI, ReactFlow, PostgreSQL, Docker]
   links:
-    - label: Live App (lattice-lab.com)
+    - label: Live App
       url: https://lattice-lab.com
+    - label: Read case study
+      url: https://ilhamlabs.io/work/lattice-lab.html
   preview: lattice-canvas
 
-- title: "Air Lune: Shared Flight Multiplayer Focus Space"
+- title: "Air Lune: Multiplayer Focus Space"
   logo: /image/air-lune-logo.svg
   logoAlt: Air Lune
   badge: { label: Live · 175+ Users, tone: accent }
-  category: Distributed Systems & Real-Time Audio
+  category: Real-Time Collaboration
   description: >-
-    A social focus platform with 175+ users that turns deep work into a shared flight between real airports.
-    Participants join shared Pomodoro sessions, see who is focusing through live presence, follow deterministic
-    aircraft movement across a MapLibre map, and talk over low-latency LiveKit voice.
+    A social focus platform that turns deep work into a shared flight between real airports, with shared
+    Pomodoro sessions, live presence, and voice chat.
   features:
-    - "**Deterministic Geospatial Movement:** Renders flight progress from persisted schedules using PostGIS instead of streaming raw coordinates over WebSockets, minimizing latency & bandwidth."
-    - "**Browser-to-LiveKit WebRTC Voice:** Direct audio channels without API proxying, plus local audio engines for ambient cabin, rain, and white-noise soundscapes."
-    - "**Server-Authoritative Focus Engine:** Redis & FastAPI backend with local countdown reconciliation, persistent flight logbooks, and private task isolation."
-    - "**Production Deployment:** Containerized with Docker Compose and Caddy on AWS Lightsail, with retained Terraform ECS/RDS scaling paths."
-  tech: [Next.js, FastAPI, PostgreSQL / PostGIS, Redis, LiveKit (WebRTC), MapLibre GL, Docker, AWS Lightsail, Caddy]
+    - "**175+ users** in shared focus sessions with low-latency LiveKit voice."
+    - "**Deterministic flight movement** rendered from PostGIS schedules instead of streaming coordinates."
+    - "**Server-authoritative timers** on Redis and FastAPI, deployed with Docker and Caddy on AWS Lightsail."
+  tech: [Next.js, FastAPI, PostGIS, Redis, LiveKit, AWS]
   links:
-    - label: Open Air Lune (airlune.space)
+    - label: Open Air Lune
       url: https://airlune.space
+    - label: Read case study
+      url: https://ilhamlabs.io/work/air-lune.html
   preview: airlune-hud
 
-- title: "Ilmora: Offline Android LLM Application"
-  logo: /image/ilmora-logo.png
-  logoAlt: Ilmora
-  badge: { label: On-Device Edge AI, tone: success }
-  category: Mobile & Privacy
+- title: Auditable Multi-Agent Framework
+  badge: { label: Siemens Energy · Thesis, tone: success }
+  category: Industrial AI
   description: >-
-    An offline mobile environment running quantized open-weights models (GGUF) directly on smartphone hardware.
-    Zero data leaves the device, providing complete confidentiality and offline utility.
+    A modular framework for industrial NLP assistants that coordinates specialized agents, tools, and
+    persistent state, with sensitive actions gated by human approval.
   features:
-    - Hardware-accelerated llama.cpp inference engine compiled with Android NDK & CMake
-    - Quantization-aware runtime handling with token-budgeted prompting
-    - Encrypted local conversation storage with zero cloud telemetry
-  tech: [Flutter, llama.cpp, GGUF, Android NDK, CMake]
+    - "**Validated in 2 industrial workflows:** factory acceptance and terminal management."
+    - "**Auditable by design:** PostgreSQL checkpointing, execution audit logs, and human approval for external actions."
+    - "**Configurable agents:** YAML-defined agents and tools behind OpenAI-compatible FastAPI streaming APIs."
+  tech: [LangGraph, LangChain, FastAPI, PostgreSQL]
   links:
-    - label: Explore Ilmora
-      url: https://ilhamlabs.github.io/ilmora-web/
+    - label: Read case study
+      url: https://ilhamlabs.io/work/industrial-agents.html
 
-- title: Multi-Agent Project Generator
-  badge: { label: Agentic Workflows, tone: accent }
-  category: LangGraph Automation
+- title: Retail Demand Forecasting (M5)
+  badge: { label: 23.8% Lower Error, tone: success }
+  category: Forecasting & Applied ML
   description: >-
-    An autonomous development team powered by LangGraph. Deconstructs natural-language specifications into
-    architecture blueprints, generates multi-file codebases, and validates syntax through typed agent handoffs.
+    28-day sales forecasts for 30,490 product-store time series, comparing classical and machine learning
+    models with chronological validation.
   features:
-    - Planner-architect-coder workflow with Pydantic typed schema validation
-    - Stateful feedback loops for automatic compilation bug fixing and test scaffolding
-    - Sandboxed file operations exporting production-ready project repositories
-  tech: [LangGraph, Gemini / GPT-4, Pydantic, Python]
+    - "**0.7595 mean RMSSE** with LightGBM, **23.8% lower** than the weekly seasonal-naive baseline."
+    - "**Leakage-safe features:** lag, rolling, and calendar features built for temporal validation."
+    - "**Benchmarked** against ARIMA and SARIMA baselines."
+  tech: [Python, LightGBM, ARIMA, SARIMA]
   links:
     - label: GitHub Repository
-      url: https://github.com/rebel47/Multi-Agent-Project-Generator
-
-- title: "When You Open Me: Write to the Future"
-  logo: /image/whenyouopen-logo.png
-  logoAlt: When You Open Me
-  logoOnLight: true
-  badge: { label: Zero-Knowledge Encryption, tone: info }
-  category: Time-Locked Web App
-  description: >-
-    Write a message to the future, locked with a password and a date. No one - not even the server - can open it
-    before its time. Encrypts messages and file attachments (up to 50 MB each) with scheduled delivery; recipients
-    cannot read content until the release time arrives and they enter the correct password.
-  features:
-    - "**AES-256 Fernet Encryption:** PBKDF2-HMAC-SHA256 with 100,000 iterations and unique random salt per message; passwords and plaintext are never stored."
-    - "**Server-Enforced Time Locks:** Database-level release verification with live countdown timers, email invitations, and unlock receipts."
-    - "**Encrypted File Attachments:** Attach up to 5 files (50 MB each) encrypted with the shared password before upload to S3, with an in-browser file viewer."
-    - "**Full Self-Hosted Stack:** FastAPI, PostgreSQL, Docker Compose, Nginx reverse proxy, scheduler, and Certbot automated SSL on AWS EC2."
-  tech: [FastAPI, PostgreSQL, AES-256 (Fernet), PBKDF2, AWS S3, Docker Compose, Nginx]
-  links:
-    - label: Open whenyouopen.me
-      url: https://whenyouopen.me
-
-- title: GPT-2 Poetry Generator with Reinforcement Learning
-  badge: { label: "~3,800 Downloads", tone: success }
-  category: Model Fine-Tuning & RL
-  description: >-
-    Fine-tuned GPT-2 (124M) on a poetry corpus with Hugging Face Transformers, then applied policy-gradient
-    reinforcement learning with custom rewards to steer rhyme, coherence, and creativity. Open-sourced on Hugging Face.
-  features:
-    - Custom reward signals scoring rhyme, coherence, and creativity
-    - Policy-gradient optimization after supervised fine-tuning
-    - Published model weights with approximately **3,800 downloads** on Hugging Face
-  tech: [PyTorch, Hugging Face Transformers, GPT-2, Policy Gradients]
-  links:
-    - label: Hugging Face Model (~3.8k DL)
-      url: https://huggingface.co/ayazfau/GPT2-124M-poetry-RL
-
-- title: Data Quality Assessment Application
-  badge: { label: Applied ML & Data, tone: info }
-  category: Automated Validation
-  description: >-
-    An intelligent data profiling and auditing application. Instantly scans tabular datasets (CSV, Excel, JSON),
-    evaluates completeness, consistency, and validity, and leverages LLM agents for executive diagnostic reports.
-  features:
-    - Automated statistical profiling with anomaly and outlier detection across schemas
-    - AI-powered diagnostic recommendations for data pipeline remediation
-    - Downloadable executive PDF audit reports for business and engineering stakeholders
-  tech: [Python, Streamlit, Gemini API, Pandas, Plotly]
-  links:
-    - label: Try Live App
-      url: https://data-quality-assessment.streamlit.app/
-  screenshot:
-    src: /image/dataquality.png
-    alt: Data Quality Assessment Tool UI
+      url: https://github.com/rebel47/Machine-Learning-Project/tree/main/Project%201
+    - label: Read case study
+      url: https://ilhamlabs.io/work/retail-forecasting.html
