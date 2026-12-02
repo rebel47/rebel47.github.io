@@ -1,12 +1,12 @@
-# Fast-facts cards shown below the hero (the #about section).
+# Highlight cards shown below the hero (the #highlights section).
 
 - value: 90M+
   title: Records Analyzed
   description: Engineered research ML pipelines at the Institute for Employment Research with positive-unlabeled learning.
 
-- value: 2+ Yrs
-  title: Enterprise AI Systems
-  description: Production multi-agent frameworks, LangGraph orchestration, and human-in-the-loop validation checkpoints.
+- value: 1st Place
+  title: Community Hackathon
+  description: "Won IT Labs Nürnberg's Shape it for Real hackathon with AccessLedger, an employee access governance prototype."
 
 - value: 4+
   title: Shipped Products

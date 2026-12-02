@@ -32,7 +32,8 @@ Each file starts with a comment describing its fields. A few conventions:
 
 - **Bold text**: bullet-style fields (project features, experience highlights, skills, hero bio) accept inline Markdown such as `**FastAPI**`. If a line *starts* with `**`, wrap it in quotes, because YAML treats a leading `*` specially.
 - **Counts are automatic**: "View All N Projects", the filter pill and the status bar are computed from `archive.yml`.
-- **Replacing the CV**: overwrite `src/assets/CV.pdf` (or `Portfolio.pdf`). The public URL stays `/assets/CV.pdf`.
+- **Replacing the CV**: overwrite `src/assets/CV.pdf` (or `Portfolio.pdf`). The public URL stays `/assets/CV.pdf`, and the "Portfolio PDF (N Pages)" label updates itself.
+- **Social share image** (the preview LinkedIn/Slack show): after changing your name, role, summary or photo, run `npm run social-card` to regenerate `src/assets/social-preview.jpg`. Requires Google Chrome.
 - **Section headings and intros** (e.g. "Selected Systems & Products") live in the section templates in [`src/_includes/sections/`](src/_includes/sections/).
 
 ## Run locally
@@ -72,9 +73,10 @@ src/
     sections/               One stylesheet per page section, media queries included
   js/
     main.js                 Entry point
-    theme.js, mobile-nav.js, copy-email.js, archive.js, scrollspy.js
+    theme.js, mobile-nav.js, copy-email.js, archive.js, scrollspy.js, contact-form.js
   assets/                   CV, Portfolio PDF, favicons, social card → /assets/
-  image/                    Headshot, project logos and screenshots → /image/
+  image/                    Headshot (WebP), project logos and screenshots → /image/
+scripts/social-card.mjs     Generates the social share image (npm run social-card)
 eleventy.config.js          Build configuration
 ```
 

@@ -192,7 +192,19 @@
     display: flex;
   }
 
-  .cv-btn span {
+  /* One labeled CV button on phones; the Portfolio PDF is in the hero, contact and footer */
+  .nav-portfolio-btn {
     display: none;
+  }
+}
+
+/* Very narrow phones (e.g. 320px): tighten spacing so the action buttons fit */
+@media (max-width: 380px) {
+  .nav-container {
+    gap: 12px;
+  }
+
+  .nav-actions {
+    gap: 6px;
   }
 }

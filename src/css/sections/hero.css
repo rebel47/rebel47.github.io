@@ -103,6 +103,18 @@
   height: 15px;
 }
 
+/* Small avatar: only shown on narrow screens (see media query below) */
+.hero-avatar {
+  display: none;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border);
+  object-fit: cover;
+  object-position: 50% 30%;
+  margin-bottom: 18px;
+}
+
 /* Hero Portrait Card */
 .hero-media {
   display: flex;
@@ -209,14 +221,31 @@
     gap: 40px;
   }
 
+  /* Name, role and CV first on phones/tablets: a small avatar replaces the portrait card */
   .hero-media {
-    order: -1;
-    justify-content: flex-start;
+    display: none;
   }
 
-  .portrait-card {
-    max-width: 240px;
+  .hero-content {
+    display: flex;
+    flex-direction: column;
   }
+
+  .hero-avatar {
+    display: block;
+    order: 0;
+  }
+
+  .status-pill {
+    order: 1;
+    align-self: flex-start;
+  }
+
+  .hero-name { order: 2; }
+  .hero-role { order: 3; }
+  .hero-ctas { order: 4; }
+  .hero-bio { order: 5; }
+  .social-bar { order: 6; }
 }
 
 @media (max-width: 480px) {

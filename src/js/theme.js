@@ -1,33 +1,42 @@
 /**
- * Dark / light theme toggle with system-preference fallback.
- * The initial theme is applied by an inline script in layouts/base.njk to
- * avoid a flash; keep STORAGE_KEY in sync with it.
+ * Dark / light theme.
+ *
+ * Until the visitor clicks the toggle, the site follows their OS setting (live).
+ * Only an explicit toggle is saved. The initial theme is applied by an inline
+ * script in layouts/base.njk to avoid a flash; keep STORAGE_KEY in sync with it.
  */
 const STORAGE_KEY = 'portfolio-theme';
+const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
 
-function getPreferredTheme() {
+function getSavedTheme() {
   try {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === 'light' || stored === 'dark') return stored;
-  } catch (_) {}
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    const saved = localStorage.getItem(STORAGE_KEY);
+    return saved === 'light' || saved === 'dark' ? saved : null;
+  } catch (_) {
+    return null;
+  }
 }
 
 export function initTheme() {
   const root = document.documentElement;
   const toggle = document.getElementById('theme-toggle');
 
-  function setTheme(theme) {
+  function applyTheme(theme) {
     root.dataset.theme = theme;
-    try {
-      localStorage.setItem(STORAGE_KEY, theme);
-    } catch (_) {}
     toggle?.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
   }
 
-  setTheme(root.dataset.theme || getPreferredTheme());
+  applyTheme(getSavedTheme() || (systemDark.matches ? 'dark' : 'light'));
+
+  systemDark.addEventListener('change', (e) => {
+    if (!getSavedTheme()) applyTheme(e.matches ? 'dark' : 'light');
+  });
 
   toggle?.addEventListener('click', () => {
-    setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(next);
+    try {
+      localStorage.setItem(STORAGE_KEY, next);
+    } catch (_) {}
   });
 }

@@ -45,8 +45,14 @@
 
       <div class="contact-form-box">
         <h3 class="form-title">Send a Quick Message</h3>
-        <form class="clean-form" action="{{ site.contactFormAction }}" method="POST">
+        <form class="clean-form" action="{{ site.contactFormAction }}" method="POST" data-contact-form>
           <input type="hidden" name="_subject" value="New message from portfolio">
+
+          {#- Spam honeypot: hidden from people, bots fill it, Formspree drops those submissions -#}
+          <div class="form-trap" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
 
           <div class="form-group">
             <label for="name">Your Name</label>
@@ -67,6 +73,7 @@
             <span>Send Message</span>
             {% icon "send" %}
           </button>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
         </form>
       </div>
     </div>

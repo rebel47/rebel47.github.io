@@ -1,6 +1,7 @@
 <section class="hero-section" id="hero">
   <div class="container hero-grid">
     <div class="hero-content">
+      <img class="hero-avatar" src="{{ site.avatar }}" alt="" width="64" height="64">
       <div class="status-pill">
         <span class="status-indicator"></span>
         <span>{{ hero.availability }}</span>
@@ -18,7 +19,7 @@
         </a>
         <a class="btn btn-secondary" href="{{ site.documents.portfolio }}" target="_blank" rel="noopener noreferrer">
           {% icon "external" %}
-          <span>Portfolio PDF (4 Pages)</span>
+          <span>Portfolio PDF{% if pdf.portfolioPages %} ({{ pdf.portfolioPages }} Pages){% endif %}</span>
         </a>
         <button class="btn btn-ghost" type="button" data-copy-email="{{ site.email }}">
           {% icon "copy" %}
@@ -45,7 +46,7 @@
     <div class="hero-media">
       <div class="portrait-card">
         <div class="portrait-image-wrapper">
-          <img src="{{ site.avatar }}" alt="{{ site.name }}" class="portrait-img" width="600" height="600" fetchpriority="high">
+          <img src="{{ site.portrait }}" alt="{{ site.name }}" class="portrait-img" width="720" height="720" fetchpriority="high">
         </div>
         <div class="portrait-details">
           {%- for fact in hero.facts %}
